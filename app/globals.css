@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body { height:100%; }
+body { background:#f3f7fb; color:#0f172a; }
+.modal-backdrop { background: rgba(0,0,0,.6); }
+.btn { @apply px-6 py-4 rounded-xl text-slate-800 text-lg font-semibold transition-all duration-150 shadow-soft border; background: linear-gradient(180deg, #ffffff 0%, #f6fbff 100%); border-color:#e2e8f0; }
+.btn:hover { filter: brightness(1.03); transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+.btn-primary { background: linear-gradient(180deg, #e8f1ff 0%, #dbeafe 100%); border-color:#bfdbfe; }
+.btn-success { background: linear-gradient(180deg, #e7f8f3 0%, #d1fae5 100%); border-color:#a7f3d0; }
+.btn-print { background: linear-gradient(180deg, #eef2ff 0%, #e0e7ff 100%); border-color:#c7d2fe; }
+.card { @apply bg-white rounded-3xl p-8 sm:p-12 shadow-soft; }
+.badge { @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-medium bg-white/70 border border-slate-200; }
+.header-title { @apply text-5xl sm:text-6xl font-extrabold tracking-tight text-slate-900; }
+.header-sub { @apply text-xl sm:text-2xl mt-1 text-slate-600; }
+.domain-chip { @apply mt-4 mb-2; }
+.progress-ring { transform: rotate(-90deg); }
